@@ -21,3 +21,11 @@ Public tools only. No secrets, customer data, supplier data, costs, margins, or 
 
 - Kings Shop helper bot: https://t.me/kings_shop_helper_bot
 - Main project: https://github.com/Kingdomofcyber1/Kings-shop
+
+## Roadmap
+
+- [ ] Unit tests with dummy data for each tool
+- [ ] SQLite examples with dummy inventory data
+- [ ] Arabic/English usage examples
+
+Beginner project, built with AI assistance. Examples must use dummy data only.
